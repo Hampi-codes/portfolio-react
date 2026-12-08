@@ -56,7 +56,7 @@ const Footer = () => {
           variants={childCopyVariant}
           whileInView="view"
         >
-          &copy; 2024 Developed by Yogesh Kumar with Love ❤️
+          &copy; 2024 Developed by Yogesh Kumar
         </motion.p>
       </motion.div>
     </div>
