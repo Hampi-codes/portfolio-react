@@ -7,8 +7,8 @@ import "./About.scss";
 const About = () => {
   const viewResumeHandler = () => {
     const link = document.createElement("a");
-    link.href = "/Yogesh-ReactJs.pdf";
-    link.download = "Yogesh_CV.pdf";
+    link.href = "/Yogesh_Kumar_Frontend_Developer_Resume.pdf";
+    link.download = "Yogesh_Kumar_Frontend_Developer_Resume.pdf";
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);
@@ -69,5 +69,5 @@ const About = () => {
 export default AppWrap(
   MotionWrap(About, "app__about"),
   "about",
-  "app__whitebg"
+  "app__whitebg",
 );

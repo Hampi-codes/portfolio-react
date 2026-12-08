@@ -1,3 +1,4 @@
+import { title } from "framer-motion/client";
 import { images } from "../constants";
 
 const info = {
@@ -24,6 +25,15 @@ const info = {
     },
   ],
   projects: [
+    {
+      title: "NestHub",
+      description: "",
+      tag: "PGMS",
+      image: images.nestHub,
+      codeLink: "https://github.com/Hampi-codes/pgsm-FE",
+      projectLink: "https://nesthub-pgms.netlify.app",
+      level: "Advanced",
+    },
     {
       title: "Quizzy",
       description:
@@ -127,6 +137,11 @@ const info = {
       name: "Ant Design",
     },
     {
+      bgColor: "#FAF9F5",
+      icon: images.claude,
+      name: "Claude",
+    },
+    {
       bgColor: "#fde3f5",
       icon: images.sass,
       name: "Sass",
@@ -192,7 +207,7 @@ const info = {
         },
       ],
       year: "Jul 2025 - Present",
-    }
+    },
   ],
 };
 

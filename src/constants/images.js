@@ -32,6 +32,8 @@ import toDoApp from "../assets/toDoApp.png";
 import quizzyApp from "../assets/quizzyApp.png";
 import hrms from "../assets/hrms.png";
 import smartCity from "../assets/smartCity.png";
+import nestHub from "../assets/nestHub.png";
+import claude from "../assets/claude-logo.png";
 
 const images = {
   email,
@@ -64,6 +66,8 @@ const images = {
   quizzyApp,
   hrms,
   smartCity,
+  nestHub,
+  claude,
 };
 
 export default images;
